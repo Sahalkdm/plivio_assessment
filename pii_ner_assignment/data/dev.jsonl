@@ -1,0 +1,119 @@
+{"id": "utt_0101", "text": "email id is priyanka dot verma at outlook dot com and card number is 5555 5555 5555 4444", "entities": [{"start": 12, "end": 29, "label": "PERSON_NAME"}, {"start": 33, "end": 55, "label": "EMAIL"}, {"start": 76, "end": 99, "label": "CREDIT_CARD"}]}
+{"id": "utt_0102", "text": "my number is 9876543210 i am calling from mumbai and i will travel on 01 02 2024", "entities": [{"start": 14, "end": 24, "label": "PHONE"}, {"start": 40, "end": 46, "label": "CITY"}, {"start": 67, "end": 77, "label": "DATE"}]}
+{"id": "utt_0103", "text": "This is sample 103 and the person_name is Jacob Sullivan.", "entities": [{"start": 42, "end": 56, "label": "PERSON_NAME"}]}
+{"id": "utt_0104", "text": "This is sample 104 and the date is 21 05 2022.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_0105", "text": "This is sample 105 and the person_name is Jesse Coleman.", "entities": [{"start": 42, "end": 55, "label": "PERSON_NAME"}]}
+{"id": "utt_0106", "text": "This is sample 106 and the credit_card is 5867 7947 2440 9242.", "entities": [{"start": 42, "end": 61, "label": "CREDIT_CARD"}]}
+{"id": "utt_0107", "text": "This is sample 107 and the city is West Christina.", "entities": [{"start": 35, "end": 49, "label": "CITY"}]}
+{"id": "utt_0108", "text": "This is sample 108 and the date is 27 03 2022.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_0109", "text": "This is sample 109 and the date is 01 09 2023.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_0110", "text": "This is sample 110 and the phone is 9398323408.", "entities": [{"start": 36, "end": 46, "label": "PHONE"}]}
+{"id": "utt_0111", "text": "This is sample 111 and the date is 30 04 2021.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_0112", "text": "This is sample 112 and the phone is 6224054928.", "entities": [{"start": 36, "end": 46, "label": "PHONE"}]}
+{"id": "utt_0113", "text": "This is sample 113 and the credit_card is 3504 9152 8638 4728.", "entities": [{"start": 42, "end": 61, "label": "CREDIT_CARD"}]}
+{"id": "utt_0114", "text": "This is sample 114 and the credit_card is 6011 8060 9601 39.", "entities": [{"start": 42, "end": 59, "label": "CREDIT_CARD"}]}
+{"id": "utt_0115", "text": "This is sample 115 and the phone is 0217775171.", "entities": [{"start": 36, "end": 46, "label": "PHONE"}]}
+{"id": "utt_0116", "text": "This is sample 116 and the person_name is Kevin Ballard.", "entities": [{"start": 42, "end": 55, "label": "PERSON_NAME"}]}
+{"id": "utt_0117", "text": "This is sample 117 and the phone is 9191893886.", "entities": [{"start": 36, "end": 46, "label": "PHONE"}]}
+{"id": "utt_0118", "text": "This is sample 118 and the phone is 8500001960.", "entities": [{"start": 36, "end": 46, "label": "PHONE"}]}
+{"id": "utt_0119", "text": "This is sample 119 and the date is 10 09 2021.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_2000", "text": "Refund the amount to 0723 2860 8643 6008 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2001", "text": "Does the bus go to Mumbai?", "entities": [{"start": 19, "end": 25, "label": "CITY"}]}
+{"id": "utt_2002", "text": "We need to ask Emily Emily about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2003", "text": "The transaction on card 6463 6212 0334 0279 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2004", "text": "We need to ask Rahul Linda about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2005", "text": "The transaction on card 7369 2379 9504 0871 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2006", "text": "I think ramesh dot ramesh at hotmail dot edu is the wrong email address.", "entities": [{"start": 8, "end": 44, "label": "EMAIL"}]}
+{"id": "utt_2007", "text": "We need to ask Keanu Ramesh about the keys.", "entities": [{"start": 15, "end": 27, "label": "PERSON_NAME"}]}
+{"id": "utt_2008", "text": "Please forward the report to suresh dot sarah at gmail dot org by EOD.", "entities": [{"start": 29, "end": 62, "label": "EMAIL"}]}
+{"id": "utt_2009", "text": "Does the bus go to Chennai?", "entities": [{"start": 19, "end": 26, "label": "CITY"}]}
+{"id": "utt_2010", "text": "Refund the amount to 2854 5803 8227 5006 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2011", "text": "You can reach the helpdesk at five zero seven six one two four nine nine five for support.", "entities": [{"start": 30, "end": 77, "label": "PHONE"}]}
+{"id": "utt_2012", "text": "Why is keanu dot priya at gov dot net contacting me?", "entities": [{"start": 7, "end": 37, "label": "EMAIL"}]}
+{"id": "utt_2013", "text": "Don't forget the party on 23 11 1999 guys.", "entities": [{"start": 26, "end": 36, "label": "DATE"}]}
+{"id": "utt_2014", "text": "Why is david dot suresh at gov dot in contacting me?", "entities": [{"start": 7, "end": 37, "label": "EMAIL"}]}
+{"id": "utt_2015", "text": "Refund the amount to 2669 4046 6317 9230 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2016", "text": "Please forward the report to ramesh dot alice at gmail dot edu by EOD.", "entities": [{"start": 29, "end": 62, "label": "EMAIL"}]}
+{"id": "utt_2017", "text": "We need to ask Keanu David about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2018", "text": "Don't forget the party on 27 11 1995 guys.", "entities": [{"start": 26, "end": 36, "label": "DATE"}]}
+{"id": "utt_2019", "text": "Why is rahul dot emily at gov dot org contacting me?", "entities": [{"start": 7, "end": 37, "label": "EMAIL"}]}
+{"id": "utt_2020", "text": "We need to ask Keanu Alice about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2021", "text": "Hey, did you get a text from 7454856812?", "entities": [{"start": 29, "end": 39, "label": "PHONE"}]}
+{"id": "utt_2022", "text": "Is Suresh David currently in the office?", "entities": [{"start": 3, "end": 15, "label": "PERSON_NAME"}]}
+{"id": "utt_2023", "text": "Refund the amount to 6531 2840 0745 6282 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2024", "text": "I think alice dot priya at outlook dot net is the wrong email address.", "entities": [{"start": 8, "end": 42, "label": "EMAIL"}]}
+{"id": "utt_2025", "text": "You can reach the helpdesk at 3370313112 for support.", "entities": [{"start": 30, "end": 40, "label": "PHONE"}]}
+{"id": "utt_2026", "text": "Booking confirmed for Alice Alice thanks.", "entities": [{"start": 22, "end": 33, "label": "PERSON_NAME"}]}
+{"id": "utt_2027", "text": "Hey, did you get a text from four two two eight three three one seven eight four?", "entities": [{"start": 29, "end": 80, "label": "PHONE"}]}
+{"id": "utt_2028", "text": "I think suresh dot keanu at gov dot org is the wrong email address.", "entities": [{"start": 8, "end": 39, "label": "EMAIL"}]}
+{"id": "utt_2029", "text": "Don't forget the party on 26 11 2021 guys.", "entities": [{"start": 26, "end": 36, "label": "DATE"}]}
+{"id": "utt_2030", "text": "I think john dot priya at gov dot org is the wrong email address.", "entities": [{"start": 8, "end": 37, "label": "EMAIL"}]}
+{"id": "utt_2031", "text": "Heading to New York for the holidays!", "entities": [{"start": 11, "end": 19, "label": "CITY"}]}
+{"id": "utt_2032", "text": "Booking confirmed for Alice Michael thanks.", "entities": [{"start": 22, "end": 35, "label": "PERSON_NAME"}]}
+{"id": "utt_2033", "text": "Hey, did you get a text from eight six nine five nine nine nine nine two seven?", "entities": [{"start": 29, "end": 78, "label": "PHONE"}]}
+{"id": "utt_2034", "text": "Don't forget the party on 22 09 2027 guys.", "entities": [{"start": 26, "end": 36, "label": "DATE"}]}
+{"id": "utt_2035", "text": "I think bob dot keanu at gov dot edu is the wrong email address.", "entities": [{"start": 8, "end": 36, "label": "EMAIL"}]}
+{"id": "utt_2036", "text": "We need to ask Sarah David about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2037", "text": "Does the bus go to Mumbai?", "entities": [{"start": 19, "end": 25, "label": "CITY"}]}
+{"id": "utt_2038", "text": "Is Priya Emily currently in the office?", "entities": [{"start": 3, "end": 14, "label": "PERSON_NAME"}]}
+{"id": "utt_2039", "text": "The transaction on card 1092 3750 0218 7975 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2040", "text": "Does the bus go to Chennai?", "entities": [{"start": 19, "end": 26, "label": "CITY"}]}
+{"id": "utt_2041", "text": "Does the bus go to Delhi?", "entities": [{"start": 19, "end": 24, "label": "CITY"}]}
+{"id": "utt_2042", "text": "Hey, did you get a text from nine two zero nine two five zero three seven three?", "entities": [{"start": 29, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2043", "text": "Why is priya dot linda at hotmail dot net contacting me?", "entities": [{"start": 7, "end": 41, "label": "EMAIL"}]}
+{"id": "utt_2044", "text": "Dial 4361005466 if it is an emergency.", "entities": [{"start": 5, "end": 15, "label": "PHONE"}]}
+{"id": "utt_2045", "text": "I think bonnie dot bob at gmail dot org is the wrong email address.", "entities": [{"start": 8, "end": 39, "label": "EMAIL"}]}
+{"id": "utt_2046", "text": "Refund the amount to 8000 1194 8620 8849 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2047", "text": "Dial nine eight five two two one three two two eight if it is an emergency.", "entities": [{"start": 5, "end": 52, "label": "PHONE"}]}
+{"id": "utt_2048", "text": "Dial four eight seven seven three one zero three three three if it is an emergency.", "entities": [{"start": 5, "end": 60, "label": "PHONE"}]}
+{"id": "utt_2049", "text": "Refund the amount to 6919 3682 5753 5482 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2050", "text": "Dial five five zero seven zero two one seven two six if it is an emergency.", "entities": [{"start": 5, "end": 52, "label": "PHONE"}]}
+{"id": "utt_2051", "text": "Why is suresh dot bob at gmail dot com contacting me?", "entities": [{"start": 7, "end": 38, "label": "EMAIL"}]}
+{"id": "utt_2052", "text": "Dial eight eight five six nine nine eight seven seven zero if it is an emergency.", "entities": [{"start": 5, "end": 58, "label": "PHONE"}]}
+{"id": "utt_2053", "text": "Refund the amount to 5422 3663 2611 8983 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2054", "text": "Why is rahul dot priya at hotmail dot net contacting me?", "entities": [{"start": 7, "end": 41, "label": "EMAIL"}]}
+{"id": "utt_2055", "text": "The transaction on card 3759 5505 6585 4912 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2056", "text": "You can reach the helpdesk at seven nine six eight five zero five zero zero six for support.", "entities": [{"start": 30, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2057", "text": "Heading to Berlin for the holidays!", "entities": [{"start": 11, "end": 17, "label": "CITY"}]}
+{"id": "utt_2058", "text": "Heading to Mumbai for the holidays!", "entities": [{"start": 11, "end": 17, "label": "CITY"}]}
+{"id": "utt_2059", "text": "You can reach the helpdesk at seven eight two four four five zero two five zero for support.", "entities": [{"start": 30, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2060", "text": "Don't forget the party on 08 02 2012 guys.", "entities": [{"start": 26, "end": 36, "label": "DATE"}]}
+{"id": "utt_2061", "text": "Hey, did you get a text from 6650894931?", "entities": [{"start": 29, "end": 39, "label": "PHONE"}]}
+{"id": "utt_2062", "text": "Dial 2187165041 if it is an emergency.", "entities": [{"start": 5, "end": 15, "label": "PHONE"}]}
+{"id": "utt_2063", "text": "We need to ask Bonnie Emily about the keys.", "entities": [{"start": 15, "end": 27, "label": "PERSON_NAME"}]}
+{"id": "utt_2064", "text": "You can reach the helpdesk at zero one three eight seven eight two seven five eight for support.", "entities": [{"start": 30, "end": 83, "label": "PHONE"}]}
+{"id": "utt_2065", "text": "Booking confirmed for Michael Sarah thanks.", "entities": [{"start": 22, "end": 35, "label": "PERSON_NAME"}]}
+{"id": "utt_2066", "text": "Our records show the meeting is on 16 09 2015 this year.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_2067", "text": "Why is david dot sarah at company dot edu contacting me?", "entities": [{"start": 7, "end": 41, "label": "EMAIL"}]}
+{"id": "utt_2068", "text": "Dial 6537896015 if it is an emergency.", "entities": [{"start": 5, "end": 15, "label": "PHONE"}]}
+{"id": "utt_2069", "text": "You can reach the helpdesk at one five six six four two nine seven five four for support.", "entities": [{"start": 30, "end": 76, "label": "PHONE"}]}
+{"id": "utt_2070", "text": "Our records show the meeting is on 24 04 2011 this year.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_2071", "text": "Does the bus go to London?", "entities": [{"start": 19, "end": 25, "label": "CITY"}]}
+{"id": "utt_2072", "text": "We need to ask Priya Linda about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2073", "text": "We need to ask Keanu David about the keys.", "entities": [{"start": 15, "end": 26, "label": "PERSON_NAME"}]}
+{"id": "utt_2074", "text": "Hey, did you get a text from four seven eight one four four three four one nine?", "entities": [{"start": 29, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2075", "text": "Hey, did you get a text from 8288067487?", "entities": [{"start": 29, "end": 39, "label": "PHONE"}]}
+{"id": "utt_2076", "text": "Booking confirmed for Bob Bonnie thanks.", "entities": [{"start": 22, "end": 32, "label": "PERSON_NAME"}]}
+{"id": "utt_2077", "text": "You can reach the helpdesk at nine four one eight two six four zero six two for support.", "entities": [{"start": 30, "end": 75, "label": "PHONE"}]}
+{"id": "utt_2078", "text": "The transaction on card 0774 3121 0345 6067 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2079", "text": "I think bonnie dot ramesh at company dot in is the wrong email address.", "entities": [{"start": 8, "end": 43, "label": "EMAIL"}]}
+{"id": "utt_2080", "text": "Dial 7327775642 if it is an emergency.", "entities": [{"start": 5, "end": 15, "label": "PHONE"}]}
+{"id": "utt_2081", "text": "Is John Sarah currently in the office?", "entities": [{"start": 3, "end": 13, "label": "PERSON_NAME"}]}
+{"id": "utt_2082", "text": "The transaction on card 8330 5162 8202 2368 was declined.", "entities": [{"start": 24, "end": 43, "label": "CREDIT_CARD"}]}
+{"id": "utt_2083", "text": "Heading to Paris for the holidays!", "entities": [{"start": 11, "end": 16, "label": "CITY"}]}
+{"id": "utt_2084", "text": "Why is emily dot david at hotmail dot net contacting me?", "entities": [{"start": 7, "end": 41, "label": "EMAIL"}]}
+{"id": "utt_2085", "text": "We need to ask Ramesh David about the keys.", "entities": [{"start": 15, "end": 27, "label": "PERSON_NAME"}]}
+{"id": "utt_2086", "text": "Dial three three zero six three five zero two nine nine if it is an emergency.", "entities": [{"start": 5, "end": 55, "label": "PHONE"}]}
+{"id": "utt_2087", "text": "Is Michael Suresh currently in the office?", "entities": [{"start": 3, "end": 17, "label": "PERSON_NAME"}]}
+{"id": "utt_2088", "text": "Dial zero five four two two zero two eight three nine if it is an emergency.", "entities": [{"start": 5, "end": 53, "label": "PHONE"}]}
+{"id": "utt_2089", "text": "Refund the amount to 3021 3021 6157 8335 immediately.", "entities": [{"start": 21, "end": 40, "label": "CREDIT_CARD"}]}
+{"id": "utt_2090", "text": "Is Linda Emily currently in the office?", "entities": [{"start": 3, "end": 14, "label": "PERSON_NAME"}]}
+{"id": "utt_2091", "text": "Heading to Chennai for the holidays!", "entities": [{"start": 11, "end": 18, "label": "CITY"}]}
+{"id": "utt_2092", "text": "Our records show the meeting is on 16 08 2015 this year.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_2093", "text": "Please forward the report to ramesh dot linda at gov dot com by EOD.", "entities": [{"start": 29, "end": 60, "label": "EMAIL"}]}
+{"id": "utt_2094", "text": "Dial six six two two two four two zero zero four if it is an emergency.", "entities": [{"start": 5, "end": 48, "label": "PHONE"}]}
+{"id": "utt_2095", "text": "We need to ask Priya Suresh about the keys.", "entities": [{"start": 15, "end": 27, "label": "PERSON_NAME"}]}
+{"id": "utt_2096", "text": "Hey, did you get a text from eight three four zero three two zero three one two?", "entities": [{"start": 29, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2097", "text": "Hey, did you get a text from zero seven three zero five one nine six zero seven?", "entities": [{"start": 29, "end": 79, "label": "PHONE"}]}
+{"id": "utt_2098", "text": "Our records show the meeting is on 24 11 1991 this year.", "entities": [{"start": 35, "end": 45, "label": "DATE"}]}
+{"id": "utt_2099", "text": "Does the bus go to London?", "entities": [{"start": 19, "end": 25, "label": "CITY"}]}
